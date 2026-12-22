@@ -27,7 +27,7 @@ piper-tts==1.9.2
 pluggy==1.7.0
 protobuf==7.37.1
 Pygments==2.21.0
-pytest==8.4.2
+pytest==9.0.3
 PyYAML==6.0.5
 regex==2026.12.19
 requests==2.34.2
