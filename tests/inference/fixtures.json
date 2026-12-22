@@ -1,0 +1,6 @@
+[
+  {"id":"pt-meeting","direction":"pt-en","text":"A próxima reunião começa amanhã às nove e trinta da manhã.","reference":"The next meeting starts tomorrow at nine thirty in the morning."},
+  {"id":"pt-negation","direction":"pt-en","text":"Mariana, não envie o relatório hoje. Envie vinte e três arquivos amanhã.","reference":"Mariana, do not send the report today. Send twenty-three files tomorrow."},
+  {"id":"en-meeting","direction":"en-pt","text":"The next meeting starts tomorrow at nine thirty in the morning.","reference":"A próxima reunião começa amanhã às nove e trinta da manhã."},
+  {"id":"en-negation","direction":"en-pt","text":"Mariana, do not send the report today. Send twenty-three files tomorrow.","reference":"Mariana, não envie o relatório hoje. Envie vinte e três arquivos amanhã."}
+]

@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\PichoVox.Core\PichoVox.Core.csproj" />
+    <PackageReference Include="NAudio" Version="2.4.0" />
+    <InternalsVisibleTo Include="PichoVox.Audio.Tests" />
+  </ItemGroup>
+</Project>

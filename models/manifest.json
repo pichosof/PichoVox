@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "models": [
+    {
+      "id": "asr-tiny", "role": "vad-asr", "repository": "Systran/faster-whisper-tiny", "revision": "d90ca5fe260221311c53c58e660288d3deb8d356", "license": "MIT",
+      "files": ["config.json", "model.bin", "tokenizer.json", "vocabulary.txt"],
+      "requiredRuntimeFiles": ["config.json", "model.bin", "tokenizer.json", "vocabulary.txt"]
+    },
+    {
+      "id": "asr-base", "role": "vad-asr", "repository": "Systran/faster-whisper-base", "revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66", "license": "MIT",
+      "files": ["config.json", "model.bin", "tokenizer.json", "vocabulary.txt"],
+      "requiredRuntimeFiles": ["config.json", "model.bin", "tokenizer.json", "vocabulary.txt"]
+    },
+    {
+      "id": "asr-small", "role": "vad-asr", "repository": "Systran/faster-whisper-small", "revision": "536b0662742c02347bc0e980a01041f333bce120", "license": "MIT",
+      "files": ["config.json", "model.bin", "tokenizer.json", "vocabulary.txt"],
+      "requiredRuntimeFiles": ["config.json", "model.bin", "tokenizer.json", "vocabulary.txt"]
+    },
+    {
+      "id": "mt-en-pt", "role": "mt", "repository": "Helsinki-NLP/opus-mt-tc-big-en-pt", "revision": "9f2863d807ecf91a374bdbecb8d01e402e90622e", "license": "CC-BY-4.0", "targetLanguageToken": ">>pob<<",
+      "files": ["config.json", "model.safetensors", "source.spm", "target.spm", "vocab.json", "tokenizer_config.json", "special_tokens_map.json", "generation_config.json"],
+      "requiredRuntimeFiles": ["ct2/model.bin", "ct2/config.json", "source/source.spm", "source/target.spm", "source/vocab.json", "source/tokenizer_config.json"]
+    },
+    {
+      "id": "mt-pt-en", "role": "mt", "repository": "Helsinki-NLP/opus-mt-ROMANCE-en", "revision": "e9ca9975e3972afd80732f08ce01d3a1339f47f8", "license": "Apache-2.0",
+      "files": ["config.json", "pytorch_model.bin", "source.spm", "target.spm", "vocab.json", "tokenizer_config.json", "generation_config.json"],
+      "requiredRuntimeFiles": ["ct2/model.bin", "ct2/config.json", "source/source.spm", "source/target.spm", "source/vocab.json", "source/tokenizer_config.json"]
+    },
+    {
+      "id": "tts-en", "role": "tts", "repository": "rhasspy/piper-voices", "revision": "c6f97394e50f7b497d4c739188a49a0f1b532767", "license": "Model card: CC0 dataset and CC0 rdh base; requires Piper >=1.5",
+      "files": ["en/en_US/joe/medium/en_US-joe-medium.onnx", "en/en_US/joe/medium/en_US-joe-medium.onnx.json", "en/en_US/joe/medium/MODEL_CARD"],
+      "requiredRuntimeFiles": ["en_US-joe-medium.onnx", "en_US-joe-medium.onnx.json", "MODEL_CARD"]
+    },
+    {
+      "id": "tts-pt", "role": "tts", "repository": "rhasspy/piper-voices", "revision": "c6f97394e50f7b497d4c739188a49a0f1b532767", "license": "Model card: CC0 dataset and CC0 rdh base; requires Piper >=1.5",
+      "files": ["pt/pt_BR/cadu/medium/pt_BR-cadu-medium.onnx", "pt/pt_BR/cadu/medium/pt_BR-cadu-medium.onnx.json", "pt/pt_BR/cadu/medium/MODEL_CARD"],
+      "requiredRuntimeFiles": ["pt_BR-cadu-medium.onnx", "pt_BR-cadu-medium.onnx.json", "MODEL_CARD"]
+    }
+  ]
+}

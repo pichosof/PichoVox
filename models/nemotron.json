@@ -1,0 +1,12 @@
+{
+  "repo": "nvidia/nemotron-3.5-asr-streaming-0.6b",
+  "revision": "ea30d66debe3740a08b573244286791d423d6b3e",
+  "file": "nemotron-3.5-asr-streaming-0.6b.q8_0.gguf",
+  "sha256": "3fc991d3badad7277c11030a7519832cddaf2057aafed6d4b25147e953a070b1",
+  "sdk": "nemo-speech-0.3.1-windows-x86_64-cuda",
+  "archiveSha256": "bb10ec6dc4bbc0b385a3a8c104ec85e64453a66b55ed1b7634fb978ea3844279",
+  "libraries": {
+    "nemo_speech_asr_c.dll": "6b3d1fc6660149d68d0e0bdda81a6401a25e9298e58128f8513c392040b18d62",
+    "nemo_speech_asr.dll": "7215422a7bdde073e913ccf52a66b9800603c8201b979ea6c2012af81664d718"
+  }
+}
